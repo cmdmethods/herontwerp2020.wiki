@@ -1,4 +1,4 @@
-Below you can find the links to colors, fonts and components used in CMD Methods. Please stick to the style shown in this Design System.
+Below you can find the links to colors, fonts and components used in CMD Methods. Please stick to the style shown in this Design System. (A free account is required to select components.)
 
 Color Palette
 https://www.figma.com/file/JHT4uVZgix4ISAD6xS56YJ/Color-Palette?node-id=0%3A1
