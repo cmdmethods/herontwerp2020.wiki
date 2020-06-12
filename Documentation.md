@@ -1,4 +1,4 @@
-*******ENG BELOW!!*******
+ENG BELOW!!
 
 # Nederlands
 
@@ -39,11 +39,7 @@ Een interactieve planner waarmee de ontwerper de CMD Methods kaarten in weken ka
 * favorieten functie weggehaald (planner is ervoor in de plaats gekomen)
 * 'What is CMD Methods' en 'What is the DOT Framework' waren eerst één pagina 
 
-### Insights waardoor we deze aanpassingen zijn gaan maken/dit concept hebben gekozen 
-* Weinig interactie met kaarten op de website
-* Geen zoekfunctie/ filteropties
-* Geen Zero state/ Onduidelijke introductie
-* Favorieten biedt weinig
+### Insights uit onderzoek die voor de volgende ook goed zijn om te weten: 
 * Kaarten worden vaak gebruikt in de beginfase van een project gebruikt om een planning te maken
 * Voorkeur fysieke kaarten (studenten geven aan het zo te hebben aangeleerd en het fijn te vinden ze zelf te kunnen sorteren - eerst niet mogelijk op de website)
 
@@ -86,11 +82,7 @@ An interactive planner where the designer can add the CMD Methods cards in weeks
 * The 'favoriting cards' function has been removed, the planner has replaced it
 * 'What is CMD Methods' and 'What is the DOT Framework' used to be one page
 
-### Insights we got from research that made us decide to make all the above changes to the website:
-* Very little interaction with the cards
-* No search function or filter options
-* No Zero state / unclear introduction
-* The favorite function isn't very useful
+### Some important insights we got from research that you should be aware of as well:
 * Cards are often used in the early stages of a project to make a planning
 * Preference for the physical cards (students indicate that they have learned to work with the physical ones and like the perks they bring, such as being able to sort them themselves - this used to be impossible on the website.) 
 
