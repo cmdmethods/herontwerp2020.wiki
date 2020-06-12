@@ -6,7 +6,7 @@ ENG BELOW!!
 * Code (hier op github)
 * Prototype
 * Design system
-* Dit document is minder noodzakelijk, maar zeker handig!
+* Dit document
 
 ## Documentatie
 Hieronder volgt een korte samenvatting over waar wij ons mee bezig gedurende de acht weken dat we aan dit project hebben gewerkt 
